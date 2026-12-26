@@ -1,28 +1,89 @@
-The J1/J2 Survival Guide 🛬✨
+---
+hide:
+  - toc
+  - navigation
+---
 
-So… you’re packing your bags and moving to the U.S. on a J1 (or tagging along as a J2)?
-Congrats! 🎉 That’s huge. But let’s be honest — figuring out life here is not as simple as hopping off the plane and grabbing a burger.
+<div class="ai-guide-hero" markdown>
 
-You’ll need to deal with things like:
+# America–India Living Guide
 
-mysterious forms with names like I-94 and DS-2019 (yes, they sound like droids from Star Wars),
+Moving to the U.S.? Curious how operations research solves real business problems? Explore experiences, practical resources and technical case studies, all in one place.
 
-proving you exist to the U.S. government (SSN, EAD),
+[Explore the living guide](ead.md){ .md-button .ai-primary } [Try interactive tools](tools.md){ .md-button .ai-secondary }
 
-getting around (driver’s license, buses, or begging friends for rides),
+</div>
 
-and the fun stuff like finding groceries that taste like home.
+## Start exploring
 
-This guide is basically a survival manual written by people who’ve already been through the “Wait, what’s an EAD?!” panic.
+<div class="grid cards ai-guide-cards" markdown>
 
-What’s inside
+-   **Living in the U.S.**
 
-📑 Visas & Paperwork – SSN, EAD, health insurance, the alphabet soup
+    ---
 
-🚗 Life Setup – bank accounts, housing, driver’s license, phone plans
+    A practical starting point for J-1/J-2 families: paperwork, transportation and everyday essentials.
 
-🍲 Food & Living – groceries, must-have kitchen hacks, where to find masala
+    [Work authorization](ead.md) · [NC driver's license](dmv-license.md) · [Groceries](groceries.md)
 
-👨‍👩‍👧 For Dependents – work options for spouses, schooling for kids, how not to get bored
+-   **Operations research & supply chain**
 
-🤦 Common Oopsies – mistakes we made so you don’t have to
+    ---
+
+    Applied optimization problems, including warehouse operations, inventory and scheduling.
+
+    [Warehouse optimization](case-studies/warehouse_opt.md) · [Inventory optimization](case-studies/inv_opt.md)
+
+-   **Interactive tools**
+
+    ---
+
+    Organize your move with a checklist and explore your own monthly living expenses with a simple calculator.
+
+    [Open the tools](tools.md)
+
+-   **About & community**
+
+    ---
+
+    Learn about the author, share your experiences or suggest a correction to help others.
+
+    [About the author](portfolio.md) · [Contribute](contributing.md)
+
+</div>
+
+## Explore the case study collection
+
+<div class="grid cards ai-guide-cards ai-case-grid" markdown>
+
+-   **[Warehouse order optimization](case-studies/warehouse_opt.md)**
+
+    Warehouse operations and order allocation.
+
+-   **[Petrochemical product mix](case-studies/blending_opt.md)**
+
+    Product blending and optimization.
+
+-   **[Airline crew scheduling](case-studies/crew_scheduling.md)**
+
+    Matching crews and operational requirements.
+
+-   **[Inventory optimization](case-studies/inv_opt.md)**
+
+    Managing inventory with analytical models.
+
+-   **[Construction equipment scheduling](case-studies/construction_opt.md)**
+
+    Allocating equipment across activities.
+
+-   **[Packaging process optimization](case-studies/packaging_opt.md)**
+
+    Improving the packaging process.
+
+</div>
+
+## A guide built from experience
+
+Moving countries can feel overwhelming: I-94s, DS-2019s, EADs, transportation, and even figuring out where to find your favorite masala. This guide is for people navigating those questions, alongside readers interested in practical operations research.
+
+Have something to add? [Help improve this guide](contributing.md).
